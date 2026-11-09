@@ -94,7 +94,7 @@ export function Hero() {
             fill
             priority
             sizes="(min-width: 768px) 48vw, 100vw"
-            className="object-cover object-bottom md:object-contain"
+            className="object-cover object-bottom md:object-contain md:object-right-bottom"
           />
         </Parallax>
       </m.div>
